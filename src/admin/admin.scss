@@ -1,0 +1,214 @@
+// Logical properties only (CLAUDE.md §2.7): the RTL build is generated from this file.
+.pbs-admin {
+	max-inline-size: 48rem;
+	margin-block-start: 1rem;
+
+	.components-notice {
+		margin-inline: 0;
+		margin-block-end: 1rem;
+	}
+}
+
+.pbs-admin__credit {
+	font-weight: 600;
+}
+
+.pbs-admin__links {
+	margin-inline-start: 0;
+	list-style: none;
+}
+
+// Breakpoints (pbs-d2, pbs-d3).
+.pbs-admin-breakpoints {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(180px, 240px));
+	gap: 16px;
+	margin-block-end: 16px;
+}
+
+.pbs-admin-custom-bps {
+	border: 0;
+	padding: 0;
+	margin-block: 0 16px;
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+
+	&__row {
+		display: grid;
+		grid-template-columns: minmax(140px, 1fr) minmax(140px, 1fr) minmax(100px, 140px) auto;
+		gap: 12px;
+		align-items: end;
+	}
+}
+
+// Templates & kits (pbs-c1, pbs-c2, pbs-c3). Logical properties only.
+.pbs-templates {
+	max-inline-size: 72rem;
+}
+
+.pbs-kits__filters {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 12px;
+	align-items: end;
+	margin-block: 16px;
+}
+
+.pbs-kits__grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+	gap: 16px;
+	margin: 0;
+	list-style: none;
+}
+
+.pbs-kit {
+	display: flex;
+	flex-direction: column;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	overflow: hidden;
+	background: #fff;
+
+	&__preview {
+		inline-size: 100%;
+		block-size: auto;
+		aspect-ratio: 8 / 5;
+		object-fit: cover;
+	}
+
+	&__swatches {
+		display: flex;
+		block-size: 96px;
+	}
+
+	&__swatch {
+		flex: 1;
+	}
+
+	&__body {
+		display: flex;
+		flex-direction: column;
+		gap: 6px;
+		padding: 12px 14px 14px;
+
+		p {
+			margin: 0;
+		}
+	}
+
+	&__name {
+		margin: 0;
+		font-size: 15px;
+	}
+
+	&__tier {
+		display: inline-block;
+		padding-inline: 6px;
+		border-radius: 4px;
+		font-size: 11px;
+		font-weight: 600;
+		background: #f0f0f1;
+
+		&.is-pro {
+			background: #1e1e1e;
+			color: #fff;
+		}
+	}
+
+	&__category,
+	&__pages {
+		// The kit's muted token, so it stays readable under the dark scheme (see the Tranzly twin).
+		color: var(--zak-muted, #646970);
+		font-size: 12px;
+	}
+}
+
+.pbs-kit-import__pages {
+	border: 0;
+	padding: 0;
+	margin-block: 12px;
+}
+
+.pbs-library__meter {
+	inline-size: 100%;
+	max-inline-size: 32rem;
+	block-size: 12px;
+}
+
+.pbs-library__items,
+.pbs-storage,
+.pbs-team {
+	margin-block-start: 12px;
+}
+
+.pbs-storage__steps {
+	margin-inline-start: 1.5em;
+}
+
+.pbs-storage__actions,
+.pbs-team__invite,
+.pbs-team__create,
+.pbs-team__join {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: end;
+	margin-block: 12px;
+}
+
+.pbs-storage__test {
+	list-style: none;
+	margin-inline-start: 0;
+
+	.is-ok {
+		color: #008a20;
+	}
+
+	.is-failed {
+		color: #d63638;
+	}
+}
+
+.pbs-team__code {
+	font-size: 14px;
+	user-select: all;
+}
+
+
+// Tabs added through `pbsw_admin_tabs`, and the site's own tabs (Pro).
+.pbs-admin-tab {
+	max-inline-size: 60rem;
+	margin-block-start: 1rem;
+}
+
+.pbs-custom-tab__content {
+	max-inline-size: 48rem;
+}
+
+.pbs-admin-custom-tabs {
+
+	&__tab {
+		border: 1px solid #dcdcde;
+		border-radius: 2px;
+		padding-block: 12px;
+		padding-inline: 16px;
+		margin-block: 0 16px;
+		display: flex;
+		flex-direction: column;
+		gap: 12px;
+	}
+
+	&__link {
+		display: grid;
+		grid-template-columns: minmax(160px, 2fr) minmax(120px, 1fr);
+		gap: 12px;
+	}
+
+	&__actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 8px;
+	}
+}

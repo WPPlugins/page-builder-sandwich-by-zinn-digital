@@ -1,0 +1,583 @@
+{
+    "src/admin-kit/Addons.js": [
+        "build/settings.js"
+    ],
+    "src/admin-kit/DataList.js": [
+        "build/settings.js"
+    ],
+    "src/admin-kit/Overview.js": [
+        "build/settings.js"
+    ],
+    "src/admin-kit/PlansScreen.js": [
+        "build/settings.js"
+    ],
+    "src/admin-kit/PromoCard.js": [
+        "build/settings.js"
+    ],
+    "src/admin-kit/Shell.js": [
+        "build/settings.js"
+    ],
+    "src/admin-kit/Support.js": [
+        "build/settings.js"
+    ],
+    "src/admin-kit/Tour.js": [
+        "build/settings.js"
+    ],
+    "src/admin-kit/Wizard.js": [
+        "build/settings.js"
+    ],
+    "src/admin-kit/plans.js": [
+        "build/settings.js"
+    ],
+    "src/admin-kit/tours.js": [
+        "build/settings.js"
+    ],
+    "src/admin-templates/Kits.js": [
+        "build/settings.js"
+    ],
+    "src/admin-templates/Templates.js": [
+        "build/settings.js"
+    ],
+    "src/admin/About.js": [
+        "build/settings.js"
+    ],
+    "src/admin/AgentReady.js": [
+        "build/settings.js"
+    ],
+    "src/admin/App.js": [
+        "build/settings.js"
+    ],
+    "src/admin/Breakpoints.js": [
+        "build/settings.js"
+    ],
+    "src/admin/Debug.js": [
+        "build/settings.js"
+    ],
+    "src/admin/DropWrap.js": [
+        "build/settings.js"
+    ],
+    "src/admin/FeedSearch.js": [
+        "build/settings.js"
+    ],
+    "src/admin/LegacyContent.js": [
+        "build/settings.js"
+    ],
+    "src/admin/PausedTabs.js": [
+        "build/settings.js"
+    ],
+    "src/admin/index.js": [
+        "build/settings.js"
+    ],
+    "src/admin/tabs.js": [
+        "build/settings.js"
+    ],
+    "src/ai/Sidebar.js": [
+        "build/ai.js"
+    ],
+    "src/ai/TextMenu.js": [
+        "build/ai.js"
+    ],
+    "src/ai/api.js": [
+        "build/ai.js"
+    ],
+    "src/ai/index.js": [
+        "build/ai.js"
+    ],
+    "src/blocks/accordion-item/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/accordion/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/alert/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/badge/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/booking/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/call-to-action/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/checklist/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/code/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/comparison-table/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/contact-buttons/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/container/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/dual-heading/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/extensions/highlight.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/extensions/text-styles.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/feature-list/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/form/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/glossary/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/icon-list/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/info-box/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/layout/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/layout/grid-overlay.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/map/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/modal/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/nav-menu/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/off-canvas/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/post-meta/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/progress-bar/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/protected/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/qr-code/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/reading-progress/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/related-posts/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/section/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/shared/dialog-edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/shared/kit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/sitemap/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/social-icons/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/star-rating/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/steps/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/tab/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/table-of-contents/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/tabs/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/testimonial/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/tooltip/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/tooltip/format.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/user-profile/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/blocks/whatsapp/edit.js": [
+        "build/blocks.js"
+    ],
+    "src/core/dev-compat/edit.js": [
+        "build/dev-compat.js"
+    ],
+    "src/core/dev-compat/known.js": [
+        "build/dev-compat.js"
+    ],
+    "src/core/dev-compat/option-controls.js": [
+        "build/dev-compat.js"
+    ],
+    "src/core/edit.js": [
+        "build/core.js"
+    ],
+    "src/core/index.js": [
+        "build/core.js"
+    ],
+    "src/core/perf/index.js": [
+        "build/core.js"
+    ],
+    "src/core/widget-fields.js": [
+        "build/core.js"
+    ],
+    "src/design/a11y/Checker.js": [
+        "build/a11y-checker.js"
+    ],
+    "src/design/a11y/checks.js": [
+        "build/a11y-checker.js"
+    ],
+    "src/design/a11y/index.js": [
+        "build/a11y-checker.js"
+    ],
+    "src/design/editor/breakpoint-items.js": [
+        "build/blocks.js",
+        "build/design.js"
+    ],
+    "src/design/editor/controls/basic.js": [
+        "build/design.js"
+    ],
+    "src/design/editor/controls/color.js": [
+        "build/blocks.js",
+        "build/design.js"
+    ],
+    "src/design/editor/controls/complex.js": [
+        "build/design.js"
+    ],
+    "src/design/editor/controls/length.js": [
+        "build/blocks.js",
+        "build/design.js"
+    ],
+    "src/design/editor/controls/token-picker.js": [
+        "build/blocks.js",
+        "build/design.js"
+    ],
+    "src/design/editor/html-attributes-control.js": [
+        "build/design.js"
+    ],
+    "src/design/editor/panel.js": [
+        "build/design.js"
+    ],
+    "src/design/icons/IconField.js": [
+        "build/core.js"
+    ],
+    "src/design/icons/IconGrid.js": [
+        "build/blocks.js",
+        "build/core.js"
+    ],
+    "src/design/icons/IconPicker.js": [
+        "build/blocks.js",
+        "build/core.js"
+    ],
+    "src/design/props/align-items.js": [
+        "build/design.js"
+    ],
+    "src/design/props/align-self.js": [
+        "build/design.js"
+    ],
+    "src/design/props/aspect-ratio.js": [
+        "build/design.js"
+    ],
+    "src/design/props/background-color.js": [
+        "build/design.js"
+    ],
+    "src/design/props/background-image.js": [
+        "build/design.js"
+    ],
+    "src/design/props/border.js": [
+        "build/design.js"
+    ],
+    "src/design/props/box-shadow.js": [
+        "build/design.js"
+    ],
+    "src/design/props/col-span.js": [
+        "build/design.js"
+    ],
+    "src/design/props/color.js": [
+        "build/design.js"
+    ],
+    "src/design/props/container-type.js": [
+        "build/design.js"
+    ],
+    "src/design/props/content-width.js": [
+        "build/design.js"
+    ],
+    "src/design/props/cursor.js": [
+        "build/design.js"
+    ],
+    "src/design/props/display.js": [
+        "build/design.js"
+    ],
+    "src/design/props/flex-basis.js": [
+        "build/design.js"
+    ],
+    "src/design/props/flex-direction.js": [
+        "build/design.js"
+    ],
+    "src/design/props/flex-grow.js": [
+        "build/design.js"
+    ],
+    "src/design/props/flex-shrink.js": [
+        "build/design.js"
+    ],
+    "src/design/props/flex-wrap.js": [
+        "build/design.js"
+    ],
+    "src/design/props/font-family.js": [
+        "build/design.js"
+    ],
+    "src/design/props/font-size.js": [
+        "build/design.js"
+    ],
+    "src/design/props/font-style.js": [
+        "build/design.js"
+    ],
+    "src/design/props/font-weight.js": [
+        "build/design.js"
+    ],
+    "src/design/props/gap.js": [
+        "build/design.js"
+    ],
+    "src/design/props/grid-area.js": [
+        "build/design.js"
+    ],
+    "src/design/props/grid-areas.js": [
+        "build/design.js"
+    ],
+    "src/design/props/grid-columns.js": [
+        "build/design.js"
+    ],
+    "src/design/props/grid-rows.js": [
+        "build/design.js"
+    ],
+    "src/design/props/heading-color.js": [
+        "build/design.js"
+    ],
+    "src/design/props/height.js": [
+        "build/design.js"
+    ],
+    "src/design/props/inset.js": [
+        "build/design.js"
+    ],
+    "src/design/props/justify-content.js": [
+        "build/design.js"
+    ],
+    "src/design/props/letter-spacing.js": [
+        "build/design.js"
+    ],
+    "src/design/props/line-height.js": [
+        "build/design.js"
+    ],
+    "src/design/props/margin.js": [
+        "build/design.js"
+    ],
+    "src/design/props/max-height.js": [
+        "build/design.js"
+    ],
+    "src/design/props/max-width.js": [
+        "build/design.js"
+    ],
+    "src/design/props/min-height.js": [
+        "build/design.js"
+    ],
+    "src/design/props/min-width.js": [
+        "build/design.js"
+    ],
+    "src/design/props/nav-active.js": [
+        "build/design.js"
+    ],
+    "src/design/props/nav-backdrop.js": [
+        "build/design.js"
+    ],
+    "src/design/props/nav-drawer-bg.js": [
+        "build/design.js"
+    ],
+    "src/design/props/nav-drawer-color.js": [
+        "build/design.js"
+    ],
+    "src/design/props/nav-drawer-width.js": [
+        "build/design.js"
+    ],
+    "src/design/props/nav-gap.js": [
+        "build/design.js"
+    ],
+    "src/design/props/nav-hover.js": [
+        "build/design.js"
+    ],
+    "src/design/props/nav-pad.js": [
+        "build/design.js"
+    ],
+    "src/design/props/nav-sub-bg.js": [
+        "build/design.js"
+    ],
+    "src/design/props/nav-sub-color.js": [
+        "build/design.js"
+    ],
+    "src/design/props/nav-sub-radius.js": [
+        "build/design.js"
+    ],
+    "src/design/props/nav-sub-shadow.js": [
+        "build/design.js"
+    ],
+    "src/design/props/nav-close-border-hover.js": [
+        "build/design.js"
+    ],
+    "src/design/props/nav-close-border.js": [
+        "build/design.js"
+    ],
+    "src/design/props/nav-toggle-border-hover.js": [
+        "build/design.js"
+    ],
+    "src/design/props/nav-toggle-border.js": [
+        "build/design.js"
+    ],
+    "src/design/props/nav-toggle-bg.js": [
+        "build/design.js"
+    ],
+    "src/design/props/nav-toggle.js": [
+        "build/design.js"
+    ],
+    "src/design/props/opacity.js": [
+        "build/design.js"
+    ],
+    "src/design/props/order.js": [
+        "build/design.js"
+    ],
+    "src/design/props/overflow.js": [
+        "build/design.js"
+    ],
+    "src/design/props/padding.js": [
+        "build/design.js"
+    ],
+    "src/design/props/place-items.js": [
+        "build/design.js"
+    ],
+    "src/design/props/position.js": [
+        "build/design.js"
+    ],
+    "src/design/props/radius.js": [
+        "build/design.js"
+    ],
+    "src/design/props/row-span.js": [
+        "build/design.js"
+    ],
+    "src/design/props/text-align.js": [
+        "build/design.js"
+    ],
+    "src/design/props/text-decoration.js": [
+        "build/design.js"
+    ],
+    "src/design/props/text-shadow.js": [
+        "build/design.js"
+    ],
+    "src/design/props/text-transform.js": [
+        "build/design.js"
+    ],
+    "src/design/props/transform.js": [
+        "build/design.js"
+    ],
+    "src/design/props/transition.js": [
+        "build/design.js"
+    ],
+    "src/design/props/width.js": [
+        "build/design.js"
+    ],
+    "src/design/props/z-index.js": [
+        "build/design.js"
+    ],
+    "src/design/site-design/ColorsSection.js": [
+        "build/site-design-page.js",
+        "build/site-design.js"
+    ],
+    "src/design/site-design/FontsSection.js": [
+        "build/site-design-page.js",
+        "build/site-design.js"
+    ],
+    "src/design/site-design/SiteDesign.js": [
+        "build/site-design-page.js",
+        "build/site-design.js"
+    ],
+    "src/design/site-design/components.js": [
+        "build/site-design-page.js",
+        "build/site-design.js"
+    ],
+    "src/design/site-design/editor.js": [
+        "build/site-design.js"
+    ],
+    "src/design/site-design/sections.js": [
+        "build/site-design-page.js",
+        "build/site-design.js"
+    ],
+    "src/design/variations.js": [
+        "build/design.js"
+    ],
+    "src/editor/index.js": [
+        "build/editor.js"
+    ],
+    "src/editor/language-switcher.js": [
+        "build/editor.js"
+    ],
+    "src/studio/app.js": [
+        "build/studio.js"
+    ],
+    "src/studio/components/canvas-guard.js": [
+        "build/studio.js"
+    ],
+    "src/studio/components/commands.js": [
+        "build/studio.js"
+    ],
+    "src/studio/components/header.js": [
+        "build/studio.js"
+    ],
+    "src/studio/components/recovery.js": [
+        "build/studio.js"
+    ],
+    "src/studio/components/revisions.js": [
+        "build/studio.js"
+    ],
+    "src/studio/components/save-pattern.js": [
+        "build/studio.js"
+    ],
+    "src/studio/components/shortcuts.js": [
+        "build/studio.js"
+    ],
+    "src/studio/components/style-transfer-panel.js": [
+        "build/studio.js"
+    ],
+    "src/studio/editor-button/index.js": [
+        "build/studio-button.js"
+    ],
+    "src/studio/hooks/use-save.js": [
+        "build/studio.js"
+    ],
+    "src/studio/lib/sidebars.js": [
+        "build/studio.js"
+    ],
+    "src/workflow/TransferPanel.js": [
+        "build/workflow.js"
+    ],
+    "src/workflow/transfer-lib.js": [
+        "build/workflow.js"
+    ]
+}

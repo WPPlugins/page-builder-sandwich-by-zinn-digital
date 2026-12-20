@@ -1,0 +1,34 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "pbsw/accordion-item",
+	"title": "Accordion item",
+	"category": "pbs-content",
+	"icon": "arrow-down-alt2",
+	"description": "One section of an accordion: a title that opens its content.",
+	"parent": [
+		"pbsw/accordion"
+	],
+	"textdomain": "page-builder-sandwich-by-zinn-digital",
+	"attributes": {
+		"title": {
+			"type": "string",
+			"default": "",
+			"role": "content"
+		},
+		"open": {
+			"type": "boolean",
+			"default": false
+		},
+		"level": {
+			"type": "integer",
+			"default": 0
+		}
+	},
+	"supports": {
+		"className": false,
+		"customClassName": false,
+		"html": false
+	},
+	"editorScript": "pbsw-blocks-editor"
+}

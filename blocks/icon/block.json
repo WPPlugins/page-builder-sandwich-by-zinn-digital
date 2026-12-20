@@ -1,0 +1,55 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "pbsw/icon",
+	"title": "Icon",
+	"category": "media",
+	"icon": "star-filled",
+	"description": "An SVG icon. The markup is cleaned before it is shown.",
+	"keywords": [
+		"icon",
+		"svg"
+	],
+	"textdomain": "page-builder-sandwich-by-zinn-digital",
+	"attributes": {
+		"svg": {
+			"type": "string",
+			"default": ""
+		},
+		"style": {
+			"type": "string",
+			"default": ""
+		},
+		"iconRef": {
+			"type": "string",
+			"default": ""
+		},
+		"display": {
+			"type": "string",
+			"enum": [
+				"inline",
+				"block"
+			]
+		},
+		"justify": {
+			"type": "string",
+			"enum": [
+				"start",
+				"center",
+				"end"
+			],
+			"default": "start"
+		},
+		"label": {
+			"type": "string",
+			"default": "",
+			"role": "content"
+		}
+	},
+	"supports": {
+		"className": false,
+		"customClassName": false,
+		"html": false
+	},
+	"editorScript": "pbsw-core-editor"
+}
